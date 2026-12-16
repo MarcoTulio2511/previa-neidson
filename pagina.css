@@ -1,0 +1,55 @@
+section{padding-block:clamp(60px,8vw,136px);align-items:center}
+section p{max-width:48ch;line-height:1.65;margin-bottom:18px}
+figure{margin:0;overflow:hidden;border-radius:10px}
+figure img{width:100%;height:100%;object-fit:cover;display:block}
+#sobre figure{border-radius:50% 50% 8px 8px;aspect-ratio:4/5;max-height:630px}
+#sobre figure img{object-position:60% center}
+em{display:block;font:14px/1.5 Arial;color:#765c48}
+#sobre a,.next a{margin-top:28px}
+.dark{display:block;background:#191512;color:#fff6e7}
+.dark small,.dark strong,.dark b,.dark a:not(.pill){color:var(--gold)}
+.dark em{color:#cebca9}
+.dark p{color:#e4d8cc}
+.dark .pill{padding:17px 25px;color:#211509}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3vw;margin:44px 0}
+.grid figure{aspect-ratio:1.26}
+.grid img{object-position:center 60%}
+.grid>div{display:flex;flex-direction:column}
+h3{font:normal clamp(26px,2.35vw,41px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:24px 0 14px}
+strong{margin-top:auto;font:24px Georgia,serif}
+#visita{align-items:start}
+dl{display:grid;grid-template-columns:auto auto;line-height:2.25;margin:22px 0}
+dd{text-align:right;margin:0;font-weight:bold}
+details{border-bottom:1px solid #43220f44}
+details:first-of-type{margin-top:14px}
+summary{display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:bold;cursor:pointer;padding:18px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font:26px Georgia;color:#9d440e}
+details[open] summary:after{content:'−'}
+#proposta{background:radial-gradient(ellipse at top right,#4c2919,transparent 65%),#191512}
+#proposta>p,.next p{max-width:68ch;font-size:19px}
+#proposta .grid>div{border-top:1px solid #ffac5477;padding-top:26px}
+b{font:italic 34px Georgia}
+.next{border-left:3px solid var(--gold);padding-left:26px}
+.next a:hover{color:white}
+@media(max-width:940px){
+nav{display:none}
+section{grid-template-columns:1fr;gap:44px}
+.grid{grid-template-columns:1fr;gap:38px}
+.grid figure{max-height:360px}
+#sobre figure{width:min(100%,450px);margin:auto}
+section p{max-width:none}
+header{position:relative}
+nav{display:flex;position:absolute;top:100%;left:0;right:0;justify-content:space-between;gap:3px;font-size:clamp(11px,3.3vw,15px);padding:14px 0;text-shadow:0 1px 4px #000,0 0 8px black}
+#proposta small{line-height:1.6;letter-spacing:2px}
+.next{padding-left:16px}
+}
+@keyframes enter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+.show,article>*,details[open] p{animation:enter .65s ease-out backwards}
+article h1,.grid>div:nth-child(2){animation-delay:.1s}
+article p,.grid>div:nth-child(3){animation-delay:.2s}
+article a{animation-delay:.3s}
+figure img{transition:transform .7s}
+figure:hover img{transform:scale(1.06)}
+}

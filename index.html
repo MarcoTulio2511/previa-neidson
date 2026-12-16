@@ -56,16 +56,16 @@ section{grid-template-columns:1fr;gap:58px;padding-block:58px}
 aside{font-size:12px}.controls{gap:6px}button{width:40px;height:40px}output{margin:0;letter-spacing:0}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-</style>
+</style><link rel="stylesheet" href="pagina.css">
 <main id="inicio">
 <img id="foto" src="1.webp" alt="Foto ilustrativa de carne assada com legumes">
 <header>
 <a href="#inicio" class="logo"><svg viewBox="0 0 48 48"><path d="M3 35h42M7 40h34M6 31a18 18 0 0 1 36 0zM12 26q2-5 7-7M24 13V9m-3 0h6"/></svg><span>Neildson<br>Jusdalia</span></a>
-<nav><a href="#inicio">Início</a><a href="#cardapio">Cardápio</a><a href="#visita">Horários e localização</a></nav>
+<nav><a href="#sobre">Sobre</a><a href="#cardapio">Cardápio</a><a href="#visita">Visite-nos</a><a href="#proposta">Por que um site?</a></nav>
 <a class="pill" href="https://wa.me/5534996945811"><svg viewBox="0 0 24 24"><path d="M3.5 17A10 10 0 1 1 7 20.7L2 22z"/><path fill="currentColor" stroke="none" d="M7 7q1-1 2 0l1.3 3-1 1.3q1.2 2.5 3.8 3.3l1.3-1.5 3 1.4q.7 3-3 3-6-1-8-8z"/></svg>WhatsApp</a>
 </header>
 <article>
-<small>Restaurante</small>
+<small>Restaurante · Prévia</small>
 <h1>Neildson<br><i>Jusdalia</i></h1>
 <p>O sabor de uma boa comida e o prazer de reunir todo mundo à mesa.</p>
 <a class="pill gold" href="#cardapio">Consultar cardápio <svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
@@ -75,19 +75,70 @@ aside{font-size:12px}.controls{gap:6px}button{width:40px;height:40px}output{marg
 <div class="controls"><output aria-live="polite">01 / 03</output><button aria-label="Foto anterior" onclick="slide(-1)">←</button><button aria-label="Próxima foto" onclick="slide(1)">→</button></div>
 </aside>
 </main>
-<section>
-<div id="cardapio"><small>Cardápio</small><h2>O que tem hoje?</h2><p>Peça o cardápio pelo WhatsApp para conferir os pratos disponíveis e os preços do dia.</p><a href="https://wa.me/5534996945811?text=Ol%C3%A1%21%20Pode%20me%20enviar%20o%20card%C3%A1pio%20de%20hoje%20com%20os%20pre%C3%A7os%3F">Pedir cardápio no WhatsApp ↗</a></div>
-<div id="visita"><small>Horários e localização</small><h2>Planeje sua visita</h2><p>Vai passar por aqui? Confirme o horário de hoje e peça a localização do restaurante em Uberlândia.</p><a href="https://wa.me/5534996945811?text=Ol%C3%A1%21%20Qual%20o%20hor%C3%A1rio%20de%20hoje%3F%20Pode%20me%20enviar%20a%20localiza%C3%A7%C3%A3o%3F">Consultar horário e endereço ↗</a></div>
+<section id="sobre">
+<figure><img src="sala.webp" alt="Salão ilustrativo com mesas de madeira e luz quente" loading="lazy"></figure>
+<div><small>Sobre a casa</small><h2>De uma mesa de família para a sua.</h2>
+<p>Em 2014, a cozinha da nossa casa ficou pequena. Os amigos traziam mais amigos para o almoço de domingo, e a gente já puxava cadeiras da varanda para caber todo mundo.</p>
+<p>Foi assim que nasceu o Neildson Jusdalia. Hoje, em Uberlândia, ainda fazemos o molho da costela na véspera e deixamos a sobremesa para dividir no meio da mesa.</p>
+<em>História fictícia e fotos ilustrativas para esta prévia.</em>
+<a href="#cardapio">Conheça os pratos ↓</a></div>
 </section>
-<footer><a href="#inicio">Neildson Jusdalia ↑</a>Prévia com imagens ilustrativas<a href="tel:+5534996945811">(34) 99694-5811</a></footer>
+<section id="cardapio" class="dark">
+<small>Cardápio</small><h2>Da cozinha à mesa</h2>
+<em>Pratos e preços fictícios. Consulte as opções reais pelo WhatsApp.</em>
+<div class="grid">
+<div><figure><img src="1.webp" loading="lazy" alt="Costela assada com molho"></figure><h3>Costela da casa</h3><p>Assada lentamente, com molho agridoce, legumes na chapa e batatas.</p><strong>R$ 48,90</strong></div>
+<div><figure><img src="2.webp" loading="lazy" alt="Frango grelhado com salada"></figure><h3>Frango com ervas</h3><p>Filé grelhado com manteiga de ervas, folhas frescas e pão tostado.</p><strong>R$ 32,90</strong></div>
+<div><figure><img src="3.webp" loading="lazy" alt="Sorvete com calda de caramelo"></figure><h3>Doce de domingo</h3><p>Sorvete de creme, calda quente de caramelo e biscoito crocante.</p><strong>R$ 16,00</strong></div>
+</div>
+<a class="pill gold" href="https://wa.me/5534996945811?text=Ol%C3%A1%21%20Pode%20me%20enviar%20o%20card%C3%A1pio%20de%20hoje%3F">Pedir cardápio de hoje ↗</a>
+</section>
+<section id="visita">
+<div><small>Visite-nos</small><h2>Hora do almoço</h2>
+<em>Horários e endereço fictícios para demonstração.</em>
+<dl><dt>Terça a sexta</dt><dd>11h às 15h</dd><dt>Sábado e domingo</dt><dd>11h às 16h</dd><dt>Segunda-feira</dt><dd>Fechado</dd></dl>
+<p>Rua do Tempero, 120<br>Centro, Uberlândia – MG</p>
+<a href="https://wa.me/5534996945811?text=Ol%C3%A1%21%20Pode%20confirmar%20o%20hor%C3%A1rio%20e%20o%20endere%C3%A7o%3F">Confirmar horário e endereço ↗</a></div>
+<div><small>Dúvidas frequentes</small><h2>Antes de vir</h2><em>Respostas de exemplo para esta prévia.</em>
+<details><summary>Posso reservar uma mesa?</summary><p>Sim. Envie o dia, o horário e o número de pessoas pelo WhatsApp e aguarde a confirmação da equipe.</p></details>
+<details><summary>Tem opção sem carne?</summary><p>Sim. Preparamos um prato com arroz, feijão, abóbora assada, couve e ovo. Consulte a disponibilidade do dia.</p></details>
+<details><summary>Posso retirar meu pedido?</summary><p>Sim. Combine o horário de retirada com a equipe pelo WhatsApp e busque o pedido no balcão.</p></details>
+<details><summary>Quais são as formas de pagamento?</summary><p>Aceitamos Pix, dinheiro e cartões de crédito e débito.</p></details>
+</div></section>
+<section id="proposta" class="dark">
+<small>Uma proposta para o Neildson Jusdalia</small>
+<h2>Por que ter um site <i>hoje?</i></h2>
+<p>São 11h30. Uma pessoa por perto procura onde almoçar. Ela quer saber se vocês estão abertos, quanto custa o prato e como chegar. Com um link no perfil do Google, ela pode decidir enquanto a equipe atende o salão.</p>
+<div class="grid">
+<div><b>01</b><h3>Ajude quem está perto a encontrar vocês</h3><p>Uma página com o nome do restaurante, o bairro e o endereço pode aparecer nas buscas locais. Um botão de rota leva o cliente direto ao mapa.</p></div>
+<div><b>02</b><h3>Ganhe tempo no WhatsApp</h3><p>Com preços, horários e respostas à vista, a equipe pode receber menos perguntas repetidas e dedicar mais tempo aos pedidos e às reservas.</p></div>
+<div><b>03</b><h3>Mantenha o cardápio em dia</h3><p>O mesmo link funciona no Instagram, no Google e no QR code das mesas. Quando um preço mudar, basta atualizar o site uma vez.</p></div>
+</div>
+<div class="next"><h3>Vamos colocar a história de vocês aqui?</h3><p>Para transformar esta prévia no site do restaurante, começamos pelas fotos da casa, pelo cardápio e pelos horários reais. Esta seção de proposta sai antes do lançamento.</p>
+<a href="https://marcotuliodev.vercel.app/">Conheça o trabalho do Marco ↗</a></div>
+</section>
+<footer><a href="#inicio">Neildson Jusdalia ↑</a>Prévia com dados fictícios e imagens ilustrativas<a href="tel:+5534996945811">(34) 99694-5811</a></footer>
 <script>
 let current=0
+const motion=matchMedia('(prefers-reduced-motion: no-preference)')
 function slide(step){
  current=(current+step+3)%3
  const photo=document.querySelector('#foto')
+ photo.onload=()=>{
+  if(motion.matches) photo.animate([{opacity:.4,transform:'scale(1.04)'},{opacity:1,transform:'scale(1)'}],{duration:600,easing:'ease-out'})
+ }
  photo.src=(current+1)+'.webp'
- photo.alt='Foto ilustrativa '+(current+1)+' de 3'
+ photo.alt=['Costela assada','Frango com ervas','Sorvete com caramelo'][current]+' (imagem ilustrativa)'
  document.querySelector('output').value='0'+(current+1)+' / 03'
+}
+if(motion.matches && 'IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>{
+  for(const entry of entries) if(entry.isIntersecting){
+   entry.target.classList.add('show')
+   observer.unobserve(entry.target)
+  }
+ },{threshold:.08})
+ document.querySelectorAll('#sobre>*,.grid>div,#visita>div,.next,section h2').forEach(el=>observer.observe(el))
 }
 </script>
 </html>
